@@ -1,0 +1,28 @@
+Welcome to the firstRepository wiki!
+
+1. 我们的团队名是：PlasmasTeam
+2. 团队成员介绍：
+    1) 姓名：胡雄柏
+      照片：
+      GitHub地址：https://github.com/Trojanpa
+      技术特长：
+
+    2) 姓名：曾宇轩
+      照片：
+      GitHub地址：
+      技术特长：
+
+    3) 姓名：梁林森
+      照片：
+      GitHub地址：
+      技术特长：
+
+    4) 姓名：张劲
+      照片：
+      GitHub地址：
+      技术特长：
+
+    5) 姓名：王勇泰
+      照片：
+      GitHub地址：
+      技术特长：
