@@ -23,12 +23,12 @@ Welcome to the firstRepository wiki!
         * 技术特长：
 
      4) * 成员姓名：张劲
-        * 照片：
+        * 照片：![zhangJin](https://github.com/Trojanpa/test/tree/master/image/zhangJin.jpg)
         * GitHub地址：https://github.com/pbygakki
         * 技术特长：
 
      5) * 成员姓名：王勇泰
-        * 照片：
+        * 照片：![WangYongTai](https://github.com/Trojanpa/test/tree/master/image/yongTai.jpg)
         * GitHub地址：https://github.com/WangYongTai
         * 技术特长：
 
