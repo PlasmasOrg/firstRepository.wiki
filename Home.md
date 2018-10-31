@@ -13,7 +13,7 @@ Welcome to the firstRepository wiki!
         * 技术特长：
 
      2) * 成员姓名：曾宇轩
-        * 照片：![](C:\Users\Administrator\Desktop\yuxuan.jpg)
+        * 照片：![yuxuan](C:\Users\Administrator\Desktop\yuxuan.jpg)
         * GitHub地址：
         * 技术特长：
 
