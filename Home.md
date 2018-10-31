@@ -13,23 +13,23 @@ Welcome to the firstRepository wiki!
         * 技术特长：
 
      2) * 成员姓名：曾宇轩
-        * 照片：![yuxuan](C:\Users\Administrator\Desktop\yuxuan.jpg)
-        * GitHub地址：
+        * 照片：
+        * GitHub地址：https://github.com/yuxuan111
         * 技术特长：
 
      3) * 成员姓名：梁林森
         * 照片：
-        * GitHub地址：
+        * GitHub地址：https://github.com/LinsenLiang
         * 技术特长：
 
      4) * 成员姓名：张劲
         * 照片：
-        * GitHub地址：
+        * GitHub地址：https://github.com/pbygakki
         * 技术特长：
 
      5) * 成员姓名：王勇泰
         * 照片：
-        * GitHub地址：
+        * GitHub地址：https://github.com/WangYongTai
         * 技术特长：
 
 ***
