@@ -11,7 +11,7 @@ Welcome to the firstRepository wiki!
 
      1) * 管理人姓名：胡雄柏
         * 照片：
-        * GitHub地址：https://github.com/Trojanpa
+        * GitHub地址：[https://github.com/Trojanpa](https://github.com/Trojanpa)
         * 技术特长：
 
      2) * 成员姓名：曾宇轩
