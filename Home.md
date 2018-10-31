@@ -13,7 +13,7 @@ Welcome to the firstRepository wiki!
         * 技术特长：
 
      2) * 成员姓名：曾宇轩
-        * 照片：https://github.com/Trojanpa/test/tree/master/image/yuxuan.jpg
+        * 照片：![yuxuan](https://github.com/Trojanpa/test/tree/master/image/yuxuan.jpg)
         * GitHub地址：https://github.com/yuxuan111
         * 技术特长：
 
