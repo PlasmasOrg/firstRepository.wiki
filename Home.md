@@ -25,7 +25,7 @@ Welcome to the firstRepository wiki!
         * 照片：![WangYongTai](https://github.com/Trojanpa/test/tree/master/image/yongTai.jpg)
         * GitHub地址：https://github.com/WangYongTai
      6) * 成员姓名：邹锦华
-        * GitHub地址：
+        * GitHub地址：https://github.com/z474871855
 
 ***
 
